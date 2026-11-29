@@ -7222,7 +7222,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 198,198,Henderson,Crystal Palace,G,4.9,12,3.58,89.09,0.0,0.0,0.0
 199,199,Benitez,Crystal Palace,G,4.5,12,0.04,0.91,0.0,0.0,0.0
 555,555,Matthews,Crystal Palace,G,4.0,12,0.0,0.0,0.0,0.0,0.0
-226,226,Pickford,Everton,G,5.5,12,2.84,89.09,0.0,0.0,0.0
+226,226,Pickford,Everton,G,5.5,12,2.84,89.09,1.0,45.0,1.0
 227,227,Travers,Everton,G,5.0,12,0.04,0.91,0.0,0.0,0.0
 228,228,King,Everton,G,4.5,12,0.0,0.0,0.0,0.0,0.0
 250,250,Leno,Fulham,G,4.5,12,3.38,90.0,0.0,0.0,0.0
@@ -7243,7 +7243,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 385,385,Trafford,Leeds,G,5.1,12,4.03,89.09,7.0,90.0,1.0
 625,625,Cairns,Leeds,G,4.0,12,0.0,0.0,0.0,0.0,0.0
 629,629,Zetterer,Leeds,G,4.0,12,0.05,0.91,0.0,0.0,0.0
-350,350,A.Becker,Liverpool,G,5.5,12,3.81,89.09,0.0,0.0,0.0
+350,350,A.Becker,Liverpool,G,5.5,12,3.81,89.09,1.0,45.0,1.0
 351,351,Mamardashvili,Liverpool,G,4.8,12,0.05,0.91,0.0,0.0,0.0
 352,352,Woodman,Liverpool,G,3.9,12,0.0,0.0,0.0,0.0,0.0
 353,353,Pecsi,Liverpool,G,4.0,12,0.0,0.0,0.0,0.0,0.0
@@ -7362,10 +7362,10 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 633,633,Ahanor,Crystal Palace,D,4.5,12,0.64,8.63,0.0,0.0,0.0
 643,643,Chilwell,Crystal Palace,D,4.3,12,0.55,5.18,0.0,0.0,0.0
 229,229,Tarkowski,Everton,D,6.2,12,0.0,0.0,0.0,0.0,0.0
-230,230,Branthwaite,Everton,D,5.5,12,3.21,87.75,0.0,0.0,0.0
-231,231,Keane,Everton,D,4.7,12,2.1,56.85,0.0,0.0,0.0
-232,232,O'Brien,Everton,D,4.8,12,2.19,66.9,0.0,0.0,0.0
-233,233,Mykolenko,Everton,D,4.6,12,2.75,86.34,0.0,0.0,0.0
+230,230,Branthwaite,Everton,D,5.5,12,3.21,87.75,1.0,45.0,1.0
+231,231,Keane,Everton,D,4.7,12,2.1,56.85,1.0,45.0,1.0
+232,232,O'Brien,Everton,D,4.8,12,2.19,66.9,1.0,45.0,1.0
+233,233,Mykolenko,Everton,D,4.6,12,2.75,86.34,1.0,45.0,1.0
 234,234,Patterson,Everton,D,4.5,12,0.0,0.0,0.0,0.0,0.0
 235,235,Aznou,Everton,D,4.0,12,0.0,0.0,0.0,0.0,0.0
 649,649,Maitland-Niles,Everton,D,4.5,12,0.7,9.08,0.0,0.0,0.0
@@ -7409,13 +7409,13 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 598,598,Elvedi,Leeds,D,4.5,12,4.35,76.95,8.0,90.0,1.0
 603,603,Lienou,Leeds,D,4.0,12,0.0,0.0,0.0,0.0,0.0
 641,641,Bard,Leeds,D,4.5,12,0.4,5.4,1.0,7.0,1.0
-356,356,Virgil,Liverpool,D,6.4,12,4.63,88.65,0.0,0.0,0.0
-357,357,Frimpong,Liverpool,D,5.1,12,0.43,6.5,0.0,0.0,0.0
-358,358,Kerkez,Liverpool,D,5.2,12,3.66,76.95,0.0,0.0,0.0
+356,356,Virgil,Liverpool,D,6.4,12,4.63,88.65,1.0,45.0,1.0
+357,357,Frimpong,Liverpool,D,5.1,12,0.43,6.5,-1.0,45.0,1.0
+358,358,Kerkez,Liverpool,D,5.2,12,3.66,76.95,1.0,45.0,1.0
 359,359,Gomez,Liverpool,D,4.9,12,0.24,2.53,0.0,0.0,0.0
 360,360,Bradley,Liverpool,D,4.9,12,0.0,0.0,0.0,0.0,0.0
 361,361,Lucky,Liverpool,D,3.9,12,0.0,0.0,0.0,0.0,0.0
-362,362,Jacquet,Liverpool,D,5.1,12,4.52,85.8,0.0,0.0,0.0
+362,362,Jacquet,Liverpool,D,5.1,12,4.52,85.8,1.0,45.0,1.0
 363,363,Leoni,Liverpool,D,3.9,12,0.0,0.0,0.0,0.0,0.0
 364,364,Tsimikas,Liverpool,D,4.8,12,0.57,13.5,0.0,0.0,0.0
 365,365,Ramsay,Liverpool,D,4.0,12,0.0,0.0,0.0,0.0,0.0
@@ -7610,15 +7610,15 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 647,647,Osorio,Crystal Palace,M,5.4,12,0.58,10.38,0.0,0.0,0.0
 21,21,Nørgaard,Everton,M,4.8,12,1.0,10.98,0.0,0.0,0.0
 209,209,Johnson,Everton,M,5.8,12,1.35,30.3,0.0,0.0,0.0
-236,236,Dewsbury-Hall,Everton,M,6.7,12,3.82,86.7,0.0,0.0,0.0
-238,238,Grealish,Everton,M,6.5,12,1.61,30.14,0.0,0.0,0.0
-239,239,Garner,Everton,M,6.0,12,3.89,85.35,0.0,0.0,0.0
+236,236,Dewsbury-Hall,Everton,M,6.7,12,3.82,86.7,5.0,45.0,1.0
+238,238,Grealish,Everton,M,6.5,12,1.61,30.14,1.0,45.0,1.0
+239,239,Garner,Everton,M,6.0,12,3.89,85.35,1.0,45.0,1.0
 242,242,George,Everton,M,5.5,12,2.84,73.2,0.0,0.0,0.0
 243,243,Alcaraz,Everton,M,4.8,12,0.17,2.17,0.0,0.0,0.0
 244,244,Armstrong,Everton,M,5.0,12,2.89,80.4,0.0,0.0,0.0
-245,245,Dibling,Everton,M,5.3,12,0.64,15.0,0.0,0.0,0.0
+245,245,Dibling,Everton,M,5.3,12,0.64,15.0,1.0,45.0,1.0
 246,246,Röhl,Everton,M,4.9,12,2.9,83.1,0.0,0.0,0.0
-247,247,Hackney,Everton,M,5.3,12,0.92,10.1,0.0,0.0,0.0
+247,247,Hackney,Everton,M,5.3,12,0.92,10.1,1.0,45.0,1.0
 654,654,Graham,Everton,M,4.4,12,0.0,0.0,0.0,0.0,0.0
 261,261,Iwobi,Fulham,M,5.4,12,3.98,80.25,0.0,0.0,0.0
 262,262,Smith Rowe,Fulham,M,5.2,12,0.67,5.7,0.0,0.0,0.0
@@ -7683,13 +7683,13 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 345,345,Tanaka,Leeds,M,4.9,12,3.39,68.1,3.0,69.0,1.0
 604,604,Cresswell,Leeds,M,4.5,12,0.0,0.0,0.0,0.0,0.0
 648,648,Bahoya,Leeds,M,4.8,12,0.1,0.88,0.0,0.0,0.0
-366,366,Wirtz,Liverpool,M,7.5,12,4.72,79.35,0.0,0.0,0.0
+366,366,Wirtz,Liverpool,M,7.5,12,4.72,79.35,6.0,45.0,1.0
 367,367,Gakpo,Liverpool,M,7.1,12,1.98,35.1,0.0,0.0,0.0
-368,368,Szoboszlai,Liverpool,M,6.7,12,4.55,83.55,0.0,0.0,0.0
-369,369,Ngumoha,Liverpool,M,5.7,12,1.71,31.35,0.0,0.0,0.0
+368,368,Szoboszlai,Liverpool,M,6.7,12,4.55,83.55,9.0,45.0,1.0
+369,369,Ngumoha,Liverpool,M,5.7,12,1.71,31.35,1.0,45.0,1.0
 370,370,Chiesa,Liverpool,M,5.3,12,0.08,0.16,0.0,0.0,0.0
 371,371,Gravenberch,Liverpool,M,5.8,12,0.99,23.15,0.0,0.0,0.0
-372,372,Mac Allister,Liverpool,M,5.4,12,3.37,74.25,0.0,0.0,0.0
+372,372,Mac Allister,Liverpool,M,5.4,12,3.37,74.25,1.0,45.0,1.0
 373,373,C.Jones,Liverpool,M,5.5,12,0.0,0.0,0.0,0.0,0.0
 374,374,Endo,Liverpool,M,4.8,12,0.16,0.16,0.0,0.0,0.0
 375,375,Nyoni,Liverpool,M,4.8,12,0.47,11.55,0.0,0.0,0.0
@@ -7698,7 +7698,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 378,378,McConnell,Liverpool,M,4.3,12,0.0,0.0,0.0,0.0,0.0
 381,381,Koumas,Liverpool,M,5.0,12,0.42,7.5,0.0,0.0,0.0
 383,383,Elliott,Liverpool,M,5.4,12,0.0,0.0,0.0,0.0,0.0
-627,627,Barcola,Liverpool,M,8.1,12,4.42,76.05,0.0,0.0,0.0
+627,627,Barcola,Liverpool,M,8.1,12,4.42,76.05,1.0,45.0,1.0
 155,155,Enzo,Man City,M,6.9,12,2.32,60.0,0.0,0.0,0.0
 237,237,Ndiaye,Man City,M,5.7,12,3.12,75.6,0.0,0.0,0.0
 397,397,Semenyo,Man City,M,8.1,12,0.0,0.0,0.0,0.0,0.0
@@ -7826,7 +7826,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 224,224,Nketiah,Crystal Palace,F,5.4,12,3.51,56.32,0.0,0.0,0.0
 225,225,Uche,Crystal Palace,F,5.0,12,0.0,0.0,0.0,0.0,0.0
 248,248,Beto,Everton,F,5.4,12,0.0,0.0,0.0,0.0,0.0
-249,249,Barry,Everton,F,5.7,12,4.03,86.38,0.0,0.0,0.0
+249,249,Barry,Everton,F,5.7,12,4.03,86.38,1.0,45.0,1.0
 271,271,Muniz,Fulham,F,5.3,12,3.79,71.7,0.0,0.0,0.0
 272,272,Kusi-Asare,Fulham,F,4.3,12,0.0,0.0,0.0,0.0,0.0
 569,569,Gonzalo,Fulham,F,5.8,12,1.41,17.82,0.0,0.0,0.0
@@ -7845,7 +7845,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 347,347,Nmecha,Leeds,F,5.2,12,1.39,13.76,1.0,13.0,1.0
 348,348,Piroe,Leeds,F,5.0,12,0.0,0.0,0.0,0.0,0.0
 349,349,Mateo Joseph,Leeds,F,4.4,12,0.0,0.0,0.0,0.0,0.0
-379,379,Isak,Liverpool,F,9.4,12,5.25,82.44,0.0,0.0,0.0
+379,379,Isak,Liverpool,F,9.4,12,5.25,82.44,1.0,45.0,1.0
 380,380,Ekitiké,Liverpool,F,7.4,12,0.0,0.0,0.0,0.0,0.0
 382,382,Danns,Liverpool,F,4.5,12,0.0,0.0,0.0,0.0,0.0
 411,411,Haaland,Man City,F,15.7,12,4.49,85.58,0.0,0.0,0.0
