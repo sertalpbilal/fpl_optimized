@@ -10583,7 +10583,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 552,552,Brobbey,Sunderland,F,5.6,16,4.17,75.9,0.0,0.0,0.0
 553,553,Isidor,Sunderland,F,5.3,16,0.52,8.85,0.0,0.0,0.0
 651,651,J.Angulo,Sunderland,F,4.4,16,0.0,0.0,1.0,1.0,1.0
-1,1,Raya,Arsenal,G,6.2,17,4.05,89.09,0.0,0.0,0.0
+1,1,Raya,Arsenal,G,6.2,17,4.05,89.09,1.0,59.0,1.0
 2,2,Arrizabalaga,Arsenal,G,4.9,17,0.05,0.91,0.0,0.0,0.0
 3,3,Meslier,Arsenal,G,4.9,17,0.0,0.0,0.0,0.0,0.0
 29,29,M.Bizot,Aston Villa,G,4.5,17,0.04,0.91,0.0,0.0,0.0
@@ -10598,16 +10598,16 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 661,661,Balcombe,Brentford,G,4.0,17,0.0,0.0,6.0,90.0,1.0
 109,109,Verbruggen,Brighton,G,5.0,17,3.8,89.09,7.0,90.0,1.0
 111,111,Steele,Brighton,G,3.8,17,0.05,0.91,0.0,0.0,0.0
-28,28,Martinez,Chelsea,G,4.9,17,3.85,89.09,0.0,0.0,0.0
+28,28,Martinez,Chelsea,G,4.9,17,3.85,89.09,3.0,90.0,1.0
 140,140,Sánchez,Chelsea,G,4.9,17,0.0,0.0,0.0,0.0,0.0
 141,141,Jörgensen,Chelsea,G,5.0,17,0.0,0.0,0.0,0.0,0.0
 560,560,Penders,Chelsea,G,4.4,17,0.04,0.9,0.0,0.0,0.0
 669,669,Sharman-Lowe,Chelsea,G,3.9,17,0.0,0.0,0.0,0.0,0.0
-110,110,Rushworth,Coventry City,G,4.4,17,2.88,89.09,0.0,0.0,0.0
+110,110,Rushworth,Coventry City,G,4.4,17,2.88,89.09,1.0,90.0,1.0
 171,171,Dovin,Coventry City,G,4.0,17,0.0,0.0,0.0,0.0,0.0
 172,172,Wilson,Coventry City,G,4.3,17,0.0,0.0,0.0,0.0,0.0
 623,623,Bentley,Coventry City,G,3.9,17,0.03,0.9,0.0,0.0,0.0
-198,198,Henderson,Crystal Palace,G,4.9,17,2.55,89.09,0.0,0.0,0.0
+198,198,Henderson,Crystal Palace,G,4.9,17,2.55,89.09,4.0,59.0,1.0
 199,199,Benitez,Crystal Palace,G,4.4,17,0.04,0.91,0.0,0.0,0.0
 555,555,Matthews,Crystal Palace,G,3.9,17,0.0,0.0,0.0,0.0,0.0
 686,686,Benetton,Crystal Palace,G,4.0,17,0.0,0.0,0.0,0.0,0.0
@@ -10643,14 +10643,14 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 386,386,Bettinelli,Man City,G,4.4,17,0.0,0.0,0.0,0.0,0.0
 587,587,Rulli,Man City,G,4.9,17,0.05,0.91,0.0,0.0,0.0
 325,325,Darlow,Man Utd,G,4.4,17,0.04,0.91,0.0,0.0,0.0
-412,412,Lammens,Man Utd,G,4.7,17,3.4,89.09,0.0,0.0,0.0
+412,412,Lammens,Man Utd,G,4.7,17,3.4,89.09,7.0,90.0,1.0
 413,413,Bayindir,Man Utd,G,4.5,17,0.0,0.0,0.0,0.0,0.0
 414,414,Heaton,Man Utd,G,4.0,17,0.0,0.0,0.0,0.0,0.0
 442,442,Pope,Newcastle,G,4.8,17,0.01,0.01,0.0,0.0,0.0
 443,443,Gillespie,Newcastle,G,4.4,17,0.0,0.0,0.0,0.0,0.0
 444,444,Jaouen,Newcastle,G,4.4,17,0.0,0.0,0.0,0.0,0.0
 567,567,Horníček,Newcastle,G,5.0,17,2.84,90.0,2.0,90.0,1.0
-467,467,Sels,Nott'm Forest,G,4.9,17,3.2,89.09,0.0,0.0,0.0
+467,467,Sels,Nott'm Forest,G,4.9,17,3.2,89.09,1.0,90.0,1.0
 468,468,John,Nott'm Forest,G,4.4,17,0.04,0.91,0.0,0.0,0.0
 590,590,Benda,Nott'm Forest,G,4.5,17,0.0,0.0,0.0,0.0,0.0
 494,494,Vicario,Spurs,G,4.5,17,0.0,0.0,0.0,0.0,0.0
@@ -10661,12 +10661,12 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 529,529,Roefs,Sunderland,G,4.8,17,3.42,89.1,6.0,90.0,1.0
 530,530,Patterson,Sunderland,G,4.0,17,0.0,0.0,0.0,0.0,0.0
 531,531,Ellborg,Sunderland,G,4.4,17,0.07,1.65,0.0,0.0,0.0
-4,4,Gabriel,Arsenal,D,8.3,17,5.24,86.85,0.0,0.0,0.0
-5,5,J.Timber,Arsenal,D,6.5,17,1.95,37.5,0.0,0.0,0.0
-6,6,Saliba,Arsenal,D,5.9,17,3.17,67.2,0.0,0.0,0.0
-8,8,Calafiori,Arsenal,D,5.5,17,2.45,46.05,0.0,0.0,0.0
-9,9,Hincapie,Arsenal,D,5.2,17,2.18,42.3,0.0,0.0,0.0
-10,10,White,Arsenal,D,5.2,17,2.88,50.85,0.0,0.0,0.0
+4,4,Gabriel,Arsenal,D,8.3,17,5.24,86.85,1.0,59.0,1.0
+5,5,J.Timber,Arsenal,D,6.5,17,1.95,37.5,1.0,3.0,1.0
+6,6,Saliba,Arsenal,D,5.9,17,3.17,67.2,1.0,59.0,1.0
+8,8,Calafiori,Arsenal,D,5.5,17,2.45,46.05,0.0,56.0,1.0
+9,9,Hincapie,Arsenal,D,5.2,17,2.18,42.3,1.0,3.0,1.0
+10,10,White,Arsenal,D,5.2,17,2.88,50.85,0.0,55.0,1.0
 11,11,Mosquera,Arsenal,D,5.0,17,0.41,1.2,0.0,0.0,0.0
 31,31,Konsa,Arsenal,D,4.5,17,1.28,24.57,0.0,0.0,0.0
 30,30,Digne,Aston Villa,D,4.5,17,0.0,0.0,0.0,0.0,0.0
@@ -10715,40 +10715,40 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 614,614,Hadjam,Brighton,D,4.5,17,0.21,0.9,1.0,27.0,1.0
 142,142,James,Chelsea,D,5.2,17,0.0,0.0,0.0,0.0,0.0
 143,143,Chalobah,Chelsea,D,5.5,17,0.0,0.0,0.0,0.0,0.0
-144,144,Gusto,Chelsea,D,4.7,17,1.3,28.5,0.0,0.0,0.0
-145,145,Fofana,Chelsea,D,5.0,17,1.29,27.75,0.0,0.0,0.0
+144,144,Gusto,Chelsea,D,4.7,17,1.3,28.5,10.0,74.0,1.0
+145,145,Fofana,Chelsea,D,5.0,17,1.29,27.75,1.0,15.0,1.0
 146,146,B.Badiashile,Chelsea,D,4.5,17,0.0,0.0,0.0,0.0,0.0
 148,148,Hato,Chelsea,D,4.4,17,0.0,0.0,0.0,0.0,0.0
 149,149,Colwill,Chelsea,D,4.8,17,0.0,0.0,0.0,0.0,0.0
 150,150,M.Sarr,Chelsea,D,4.5,17,0.0,0.0,0.0,0.0,0.0
-151,151,Acheampong,Chelsea,D,4.5,17,3.94,83.55,0.0,0.0,0.0
+151,151,Acheampong,Chelsea,D,4.5,17,3.94,83.55,2.0,90.0,1.0
 152,152,Palestra,Chelsea,D,5.2,17,2.61,54.15,0.0,0.0,0.0
-200,200,Lacroix,Chelsea,D,5.8,17,3.4,67.95,0.0,0.0,0.0
+200,200,Lacroix,Chelsea,D,5.8,17,3.4,67.95,3.0,90.0,1.0
 561,561,Anselmino,Chelsea,D,4.5,17,0.0,0.0,0.0,0.0,0.0
-583,583,Chavarria,Chelsea,D,4.9,17,3.64,78.75,0.0,0.0,0.0
+583,583,Chavarria,Chelsea,D,4.9,17,3.64,78.75,2.0,90.0,1.0
 670,670,Subuloye,Chelsea,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-91,91,Pinnock,Coventry City,D,4.5,17,2.9,85.65,0.0,0.0,0.0
-173,173,Thomas,Coventry City,D,3.9,17,3.18,84.9,0.0,0.0,0.0
+91,91,Pinnock,Coventry City,D,4.5,17,2.9,85.65,1.0,90.0,1.0
+173,173,Thomas,Coventry City,D,3.9,17,3.18,84.9,1.0,90.0,1.0
 174,174,Kitching,Coventry City,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-175,175,van Ewijk,Coventry City,D,3.8,17,2.43,84.75,0.0,0.0,0.0
-176,176,Dasilva,Coventry City,D,4.0,17,1.12,22.32,0.0,0.0,0.0
+175,175,van Ewijk,Coventry City,D,3.8,17,2.43,84.75,3.0,90.0,1.0
+176,176,Dasilva,Coventry City,D,4.0,17,1.12,22.32,1.0,16.0,1.0
 177,177,Kesler-Hayden,Coventry City,D,3.9,17,0.18,0.54,0.0,0.0,0.0
 178,178,Bidwell,Coventry City,D,3.9,17,0.0,0.0,0.0,0.0,0.0
 179,179,Latibeaudiere,Coventry City,D,3.9,17,0.15,1.05,0.0,0.0,0.0
 180,180,Woolfenden,Coventry City,D,3.9,17,0.05,0.2,0.0,0.0,0.0
 181,181,Brau,Coventry City,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-182,182,Amenda,Coventry City,D,3.8,17,1.65,63.9,0.0,0.0,0.0
-656,656,Mfuni,Coventry City,D,4.0,17,2.37,78.6,0.0,0.0,0.0
-153,153,Disasi,Crystal Palace,D,4.4,17,2.65,86.85,0.0,0.0,0.0
-202,202,Richards,Crystal Palace,D,4.8,17,2.89,87.9,0.0,0.0,0.0
-203,203,Canvot,Crystal Palace,D,4.7,17,2.41,79.5,0.0,0.0,0.0
-204,204,Mitchell,Crystal Palace,D,4.2,17,1.44,49.65,0.0,0.0,0.0
+182,182,Amenda,Coventry City,D,3.8,17,1.65,63.9,1.0,73.0,1.0
+656,656,Mfuni,Coventry City,D,4.0,17,2.37,78.6,1.0,90.0,1.0
+153,153,Disasi,Crystal Palace,D,4.4,17,2.65,86.85,1.0,59.0,1.0
+202,202,Richards,Crystal Palace,D,4.8,17,2.89,87.9,0.0,59.0,1.0
+203,203,Canvot,Crystal Palace,D,4.7,17,2.41,79.5,1.0,59.0,1.0
+204,204,Mitchell,Crystal Palace,D,4.2,17,1.44,49.65,1.0,59.0,1.0
 205,205,Sosa,Crystal Palace,D,4.5,17,0.0,0.0,0.0,0.0,0.0
 206,206,Chadi Riad,Crystal Palace,D,4.3,17,0.0,0.0,0.0,0.0,0.0
 207,207,Mingueza,Crystal Palace,D,4.2,17,2.33,76.2,0.0,0.0,0.0
 220,220,Cardines,Crystal Palace,D,4.5,17,0.0,0.0,0.0,0.0,0.0
 577,577,Tomiyasu,Crystal Palace,D,4.3,17,0.45,5.15,0.0,0.0,0.0
-588,588,Khalaili,Crystal Palace,D,4.9,17,0.98,32.4,0.0,0.0,0.0
+588,588,Khalaili,Crystal Palace,D,4.9,17,0.98,32.4,1.0,59.0,1.0
 633,633,Ahanor,Crystal Palace,D,4.5,17,0.0,0.0,0.0,0.0,0.0
 643,643,Chilwell,Crystal Palace,D,4.3,17,0.0,0.0,0.0,0.0,0.0
 229,229,Tarkowski,Everton,D,6.1,17,4.89,86.85,0.0,90.0,1.0
@@ -10824,13 +10824,13 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 396,396,Vitor Reis,Man City,D,4.4,17,0.08,0.24,0.0,0.0,0.0
 622,622,Braithwaite,Man City,D,3.9,17,0.0,0.0,0.0,0.0,0.0
 416,416,De Ligt,Man Utd,D,4.9,17,1.55,35.55,0.0,0.0,0.0
-417,417,Dalot,Man Utd,D,4.6,17,2.79,66.75,0.0,0.0,0.0
-418,418,Maguire,Man Utd,D,4.5,17,3.51,87.9,0.0,0.0,0.0
+417,417,Dalot,Man Utd,D,4.6,17,2.79,66.75,1.0,21.0,1.0
+418,418,Maguire,Man Utd,D,4.5,17,3.51,87.9,5.0,90.0,1.0
 419,419,Martinez,Man Utd,D,4.8,17,0.65,15.84,0.0,0.0,0.0
 420,420,Yoro,Man Utd,D,4.8,17,0.0,0.0,0.0,0.0,0.0
-421,421,Heaven,Man Utd,D,4.2,17,0.66,16.46,0.0,0.0,0.0
-422,422,Mazraoui,Man Utd,D,4.3,17,1.93,46.5,0.0,0.0,0.0
-423,423,Shaw,Man Utd,D,4.2,17,3.21,84.0,0.0,0.0,0.0
+421,421,Heaven,Man Utd,D,4.2,17,0.66,16.46,1.0,12.0,1.0
+422,422,Mazraoui,Man Utd,D,4.3,17,1.93,46.5,8.0,77.0,1.0
+423,423,Shaw,Man Utd,D,4.2,17,3.21,84.0,6.0,90.0,1.0
 424,424,Amass,Man Utd,D,3.9,17,0.0,0.0,0.0,0.0,0.0
 425,425,Fredricson,Man Utd,D,4.0,17,0.0,0.0,0.0,0.0,0.0
 683,683,Armer,Man Utd,D,4.0,17,0.0,0.0,0.0,0.0,0.0
@@ -10845,19 +10845,19 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 593,593,Dedić,Newcastle,D,4.3,17,0.82,23.55,1.0,17.0,1.0
 609,609,Shahar,Newcastle,D,4.0,17,0.0,0.0,0.0,0.0,0.0
 663,663,Pivas,Newcastle,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-201,201,Muñoz,Nott'm Forest,D,5.2,17,3.13,80.4,0.0,0.0,0.0
-469,469,N.Williams,Nott'm Forest,D,4.8,17,1.54,34.16,0.0,0.0,0.0
+201,201,Muñoz,Nott'm Forest,D,5.2,17,3.13,80.4,1.0,45.0,1.0
+469,469,N.Williams,Nott'm Forest,D,4.8,17,1.54,34.16,0.0,45.0,1.0
 470,470,Morato,Nott'm Forest,D,5.0,17,0.0,0.0,0.0,0.0,0.0
-471,471,Milenković,Nott'm Forest,D,5.4,17,1.61,43.19,0.0,0.0,0.0
-472,472,Murillo,Nott'm Forest,D,5.5,17,3.34,82.05,0.0,0.0,0.0
+471,471,Milenković,Nott'm Forest,D,5.4,17,1.61,43.19,1.0,24.0,1.0
+472,472,Murillo,Nott'm Forest,D,5.5,17,3.34,82.05,1.0,90.0,1.0
 473,473,Aina,Nott'm Forest,D,4.0,17,0.75,13.31,0.0,0.0,0.0
-474,474,Jair Cunha,Nott'm Forest,D,4.4,17,2.59,77.7,0.0,0.0,0.0
+474,474,Jair Cunha,Nott'm Forest,D,4.4,17,2.59,77.7,1.0,65.0,1.0
 475,475,Savona,Nott'm Forest,D,4.5,17,0.0,0.0,0.0,0.0,0.0
 476,476,O.Richards,Nott'm Forest,D,3.9,17,0.0,0.0,0.0,0.0,0.0
 477,477,Abbott,Nott'm Forest,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-478,478,Netz,Nott'm Forest,D,4.4,17,1.76,51.0,0.0,0.0,0.0
+478,478,Netz,Nott'm Forest,D,4.4,17,1.76,51.0,1.0,90.0,1.0
 479,479,Bindon,Nott'm Forest,D,4.0,17,0.0,0.0,0.0,0.0,0.0
-581,581,Diomande,Nott'm Forest,D,5.3,17,2.68,67.2,0.0,0.0,0.0
+581,581,Diomande,Nott'm Forest,D,5.3,17,2.68,67.2,2.0,90.0,1.0
 112,112,Van Hecke,Spurs,D,5.2,17,3.94,86.7,9.0,90.0,1.0
 147,147,Tosin,Spurs,D,4.3,17,0.0,0.0,0.0,0.0,0.0
 498,498,Senesi,Spurs,D,5.6,17,0.35,7.5,0.0,0.0,0.0
@@ -10887,19 +10887,19 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 677,677,Jones,Sunderland,D,4.0,17,0.0,0.0,0.0,0.0,0.0
 7,7,Lewis-Skelly,Arsenal,M,5.2,17,0.66,13.74,0.0,0.0,0.0
 12,12,Saka,Arsenal,M,9.4,17,0.0,0.0,0.0,0.0,0.0
-13,13,Rice,Arsenal,M,7.4,17,4.44,82.95,0.0,0.0,0.0
+13,13,Rice,Arsenal,M,7.4,17,4.44,82.95,4.0,59.0,1.0
 14,14,Eze,Arsenal,M,6.2,17,1.91,27.9,0.0,0.0,0.0
-15,15,Ødegaard,Arsenal,M,6.8,17,5.09,75.9,0.0,0.0,0.0
-16,16,Madueke,Arsenal,M,6.2,17,4.45,76.5,0.0,0.0,0.0
-17,17,Merino,Arsenal,M,5.6,17,1.39,22.7,0.0,0.0,0.0
+15,15,Ødegaard,Arsenal,M,6.8,17,5.09,75.9,1.0,59.0,1.0
+16,16,Madueke,Arsenal,M,6.2,17,4.45,76.5,1.0,2.0,1.0
+17,17,Merino,Arsenal,M,5.6,17,1.39,22.7,1.0,59.0,1.0
 18,18,Martinelli,Arsenal,M,6.3,17,0.0,0.0,0.0,0.0,0.0
 19,19,Zubimendi,Arsenal,M,5.2,17,0.77,1.88,0.0,0.0,0.0
-20,20,Dowman,Arsenal,M,5.2,17,0.42,7.02,0.0,0.0,0.0
+20,20,Dowman,Arsenal,M,5.2,17,0.42,7.02,0.0,56.0,1.0
 22,22,Nwaneri,Arsenal,M,5.4,17,0.0,0.0,0.0,0.0,0.0
 23,23,Fábio Vieira,Arsenal,M,5.5,17,0.0,0.0,0.0,0.0,0.0
 24,24,Nelson,Arsenal,M,5.5,17,0.0,0.0,0.0,0.0,0.0
 452,452,Bruno G.,Arsenal,M,6.7,17,3.98,72.75,0.0,0.0,0.0
-557,557,Tzolis,Arsenal,M,6.0,17,4.4,70.8,0.0,0.0,0.0
+557,557,Tzolis,Arsenal,M,6.0,17,4.4,70.8,1.0,59.0,1.0
 35,35,Bogarde,Aston Villa,M,4.8,17,0.28,7.8,0.0,0.0,0.0
 41,41,Buendía,Aston Villa,M,5.6,17,1.97,35.85,3.0,65.0,1.0
 44,44,Bailey,Aston Villa,M,5.4,17,0.0,0.0,0.0,0.0,0.0
@@ -10960,39 +10960,39 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 639,639,Andrés,Brighton,M,5.5,17,2.79,73.95,2.0,80.0,1.0
 652,652,Azeez,Brighton,M,5.5,17,0.11,0.55,0.0,0.0,0.0
 658,658,Ibrahim,Brighton,M,4.5,17,0.0,0.0,0.0,0.0,0.0
-40,40,Rogers,Chelsea,M,8.0,17,5.37,85.8,0.0,0.0,0.0
-101,101,Henderson,Chelsea,M,4.9,17,0.86,22.23,0.0,0.0,0.0
-154,154,Palmer,Chelsea,M,9.5,17,5.55,82.73,0.0,0.0,0.0
-156,156,Neto,Chelsea,M,6.6,17,4.66,81.9,0.0,0.0,0.0
+40,40,Rogers,Chelsea,M,8.0,17,5.37,85.8,5.0,90.0,1.0
+101,101,Henderson,Chelsea,M,4.9,17,0.86,22.23,2.0,90.0,1.0
+154,154,Palmer,Chelsea,M,9.5,17,5.55,82.73,6.0,90.0,1.0
+156,156,Neto,Chelsea,M,6.6,17,4.66,81.9,2.0,90.0,1.0
 157,157,Estêvão,Chelsea,M,6.3,17,1.31,19.38,0.0,0.0,0.0
 158,158,Gittens,Chelsea,M,5.8,17,0.34,0.8,0.0,0.0,0.0
-159,159,Caicedo,Chelsea,M,5.3,17,3.88,87.0,0.0,0.0,0.0
-161,161,Lavia,Chelsea,M,5.0,17,3.37,75.6,0.0,0.0,0.0
+159,159,Caicedo,Chelsea,M,5.3,17,3.88,87.0,3.0,74.0,1.0
+161,161,Lavia,Chelsea,M,5.0,17,3.37,75.6,0.0,15.0,1.0
 163,163,D.Essugo,Chelsea,M,4.5,17,0.0,0.0,0.0,0.0,0.0
-164,164,Quenda,Chelsea,M,5.2,17,0.43,7.34,0.0,0.0,0.0
-568,568,Barco,Chelsea,M,5.3,17,0.75,10.71,0.0,0.0,0.0
+164,164,Quenda,Chelsea,M,5.2,17,0.43,7.34,1.0,1.0,1.0
+568,568,Barco,Chelsea,M,5.3,17,0.75,10.71,1.0,1.0,1.0
 662,662,Nicoll-Jazuli,Chelsea,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 104,104,Onyeka,Coventry City,M,4.7,17,1.17,32.7,0.0,0.0,0.0
 183,183,Rudoni,Coventry City,M,5.1,17,3.37,70.2,0.0,0.0,0.0
 184,184,Grimes,Coventry City,M,4.7,17,1.09,21.91,0.0,0.0,0.0
-185,185,Sakamoto,Coventry City,M,4.8,17,1.95,51.15,0.0,0.0,0.0
-186,186,Mason-Clark,Coventry City,M,5.2,17,0.94,14.76,0.0,0.0,0.0
+185,185,Sakamoto,Coventry City,M,4.8,17,1.95,51.15,2.0,90.0,1.0
+186,186,Mason-Clark,Coventry City,M,5.2,17,0.94,14.76,6.0,15.0,1.0
 187,187,Eccles,Coventry City,M,4.7,17,0.0,0.0,0.0,0.0,0.0
-188,188,Torp,Coventry City,M,5.2,17,2.63,65.1,0.0,0.0,0.0
+188,188,Torp,Coventry City,M,5.2,17,2.63,65.1,2.0,73.0,1.0
 189,189,Shepherd,Coventry City,M,4.2,17,0.0,0.0,0.0,0.0,0.0
 190,190,Tchaouna,Coventry City,M,5.2,17,0.27,1.75,0.0,0.0,0.0
 191,191,Borges Rodrigues,Coventry City,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 192,192,Andrews,Coventry City,M,4.5,17,0.0,0.0,0.0,0.0,0.0
-575,575,Yirenkyi,Coventry City,M,4.6,17,1.6,47.25,0.0,0.0,0.0
-584,584,Hamer,Coventry City,M,5.2,17,2.28,58.65,0.0,0.0,0.0
-655,655,Gboho,Coventry City,M,5.5,17,1.2,23.34,0.0,0.0,0.0
+575,575,Yirenkyi,Coventry City,M,4.6,17,1.6,47.25,0.0,16.0,1.0
+584,584,Hamer,Coventry City,M,5.2,17,2.28,58.65,3.0,90.0,1.0
+655,655,Gboho,Coventry City,M,5.5,17,1.2,23.34,2.0,74.0,1.0
 42,42,Guessand,Crystal Palace,M,5.3,17,0.39,9.45,0.0,0.0,0.0
 208,208,Sarr,Crystal Palace,M,6.1,17,0.0,0.0,0.0,0.0,0.0
-210,210,Wharton,Crystal Palace,M,5.2,17,2.88,84.75,0.0,0.0,0.0
-211,211,Yeremy,Crystal Palace,M,5.5,17,2.97,76.35,0.0,0.0,0.0
+210,210,Wharton,Crystal Palace,M,5.2,17,2.88,84.75,1.0,59.0,1.0
+211,211,Yeremy,Crystal Palace,M,5.5,17,2.97,76.35,1.0,59.0,1.0
 212,212,Hughes,Crystal Palace,M,4.2,17,0.7,9.28,0.0,0.0,0.0
 213,213,Lerma,Crystal Palace,M,4.8,17,0.67,15.59,0.0,0.0,0.0
-214,214,Kamada,Crystal Palace,M,5.0,17,2.78,83.1,0.0,0.0,0.0
+214,214,Kamada,Crystal Palace,M,5.0,17,2.78,83.1,2.0,59.0,1.0
 215,215,Devenny,Crystal Palace,M,5.0,17,0.0,0.0,0.0,0.0,0.0
 216,216,Esse,Crystal Palace,M,5.0,17,0.0,0.0,0.0,0.0,0.0
 217,217,M.França,Crystal Palace,M,4.9,17,0.0,0.0,0.0,0.0,0.0
@@ -11002,7 +11002,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 241,241,McNeil,Crystal Palace,M,5.2,17,1.72,44.25,0.0,0.0,0.0
 595,595,Gozo,Crystal Palace,M,4.8,17,0.0,0.0,0.0,0.0,0.0
 644,644,Timber,Crystal Palace,M,4.9,17,0.0,0.0,0.0,0.0,0.0
-647,647,Osorio,Crystal Palace,M,5.4,17,2.67,68.25,0.0,0.0,0.0
+647,647,Osorio,Crystal Palace,M,5.4,17,2.67,68.25,0.0,59.0,1.0
 21,21,Nørgaard,Everton,M,4.8,17,0.0,0.0,0.0,0.0,0.0
 209,209,Johnson,Everton,M,5.7,17,0.72,11.88,0.0,0.0,0.0
 236,236,Dewsbury-Hall,Everton,M,6.7,17,4.76,86.53,2.0,90.0,1.0
@@ -11113,20 +11113,20 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 621,621,McAidoo,Man City,M,4.3,17,0.15,0.15,0.0,0.0,0.0
 628,628,Allan,Man City,M,6.0,17,0.1,0.2,0.0,0.0,0.0
 653,653,Samba,Man City,M,4.4,17,0.0,0.0,0.0,0.0,0.0
-43,43,Tielemans,Man Utd,M,5.5,17,3.08,65.7,0.0,0.0,0.0
+43,43,Tielemans,Man Utd,M,5.5,17,3.08,65.7,9.0,87.0,1.0
 131,131,Baleba,Man Utd,M,4.8,17,0.0,0.0,0.0,0.0,0.0
-162,162,Andrey Santos,Man Utd,M,4.6,17,1.61,40.2,0.0,0.0,0.0
-415,415,Dorgu,Man Utd,M,5.7,17,1.3,21.4,0.0,0.0,0.0
-426,426,B.Fernandes,Man Utd,M,11.7,17,5.64,86.1,0.0,0.0,0.0
-427,427,Mbeumo,Man Utd,M,7.5,17,4.32,73.95,0.0,0.0,0.0
+162,162,Andrey Santos,Man Utd,M,4.6,17,1.61,40.2,1.0,11.0,1.0
+415,415,Dorgu,Man Utd,M,5.7,17,1.3,21.4,5.0,68.0,1.0
+426,426,B.Fernandes,Man Utd,M,11.7,17,5.64,86.1,6.0,90.0,1.0
+427,427,Mbeumo,Man Utd,M,7.5,17,4.32,73.95,3.0,78.0,1.0
 428,428,Cunha,Man Utd,M,7.7,17,2.3,38.25,0.0,0.0,0.0
-429,429,Rashford,Man Utd,M,6.8,17,3.82,62.4,0.0,0.0,0.0
-430,430,Mount,Man Utd,M,5.4,17,2.36,45.3,0.0,0.0,0.0
+429,429,Rashford,Man Utd,M,6.8,17,3.82,62.4,11.0,87.0,1.0
+430,430,Mount,Man Utd,M,5.4,17,2.36,45.3,6.0,90.0,1.0
 431,431,Amad,Man Utd,M,5.6,17,1.39,21.9,0.0,0.0,0.0
-432,432,Mainoo,Man Utd,M,5.5,17,3.21,74.7,0.0,0.0,0.0
+432,432,Mainoo,Man Utd,M,5.5,17,3.21,74.7,5.0,90.0,1.0
 433,433,Ugarte,Man Utd,M,5.0,17,0.0,0.0,0.0,0.0,0.0
 434,434,J.Fletcher,Man Utd,M,4.8,17,0.0,0.0,0.0,0.0,0.0
-435,435,Lacey,Man Utd,M,4.9,17,0.42,1.0,0.0,0.0,0.0
+435,435,Lacey,Man Utd,M,4.9,17,0.42,1.0,1.0,2.0,1.0
 436,436,Collyer,Man Utd,M,5.0,17,0.0,0.0,0.0,0.0,0.0
 437,437,Bendito Mantato,Man Utd,M,4.3,17,0.0,0.0,0.0,0.0,0.0
 438,438,Fletcher,Man Utd,M,4.3,17,0.0,0.0,0.0,0.0,0.0
@@ -11144,16 +11144,16 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 659,659,Miley,Newcastle,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 665,665,Mills,Newcastle,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 666,666,Thompson,Newcastle,M,4.5,17,0.0,0.0,0.0,0.0,0.0
-480,480,Gibbs-White,Nott'm Forest,M,8.0,17,4.76,87.03,0.0,0.0,0.0
+480,480,Gibbs-White,Nott'm Forest,M,8.0,17,4.76,87.03,2.0,90.0,1.0
 482,482,Hudson-Odoi,Nott'm Forest,M,5.7,17,0.34,3.15,0.0,0.0,0.0
-483,483,Ndoye,Nott'm Forest,M,5.4,17,3.02,59.85,0.0,0.0,0.0
+483,483,Ndoye,Nott'm Forest,M,5.4,17,3.02,59.85,2.0,65.0,1.0
 484,484,Hutchinson,Nott'm Forest,M,5.4,17,0.0,0.0,0.0,0.0,0.0
 485,485,Bakwa,Nott'm Forest,M,5.5,17,0.0,0.0,0.0,0.0,0.0
-486,486,McAtee,Nott'm Forest,M,5.5,17,0.9,14.36,0.0,0.0,0.0
+486,486,McAtee,Nott'm Forest,M,5.5,17,0.9,14.36,1.0,24.0,1.0
 487,487,Dominguez,Nott'm Forest,M,4.7,17,0.17,1.2,0.0,0.0,0.0
-488,488,I.Sangaré,Nott'm Forest,M,4.6,17,2.31,56.1,0.0,0.0,0.0
+488,488,I.Sangaré,Nott'm Forest,M,4.6,17,2.31,56.1,2.0,90.0,1.0
 489,489,Yates,Nott'm Forest,M,4.3,17,0.98,24.0,0.0,0.0,0.0
-558,558,Schlager,Nott'm Forest,M,4.9,17,3.48,83.1,0.0,0.0,0.0
+558,558,Schlager,Nott'm Forest,M,4.9,17,3.48,83.1,2.0,65.0,1.0
 679,679,McDonnell,Nott'm Forest,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 403,403,Sávio,Spurs,M,6.4,17,0.0,0.0,0.0,0.0,0.0
 455,455,Tonali,Spurs,M,5.1,17,3.49,83.7,2.0,90.0,1.0
@@ -11190,7 +11190,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 675,675,Proctor,Sunderland,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 685,685,Whittaker,Sunderland,M,4.5,17,0.0,0.0,0.0,0.0,0.0
 25,25,Gyökeres,Arsenal,F,6.9,17,1.28,17.85,0.0,0.0,0.0
-26,26,Havertz,Arsenal,F,7.5,17,4.84,71.7,0.0,0.0,0.0
+26,26,Havertz,Arsenal,F,7.5,17,4.84,71.7,1.0,59.0,1.0
 27,27,G.Jesus,Arsenal,F,5.9,17,0.0,0.0,0.0,0.0,0.0
 55,55,Watkins,Aston Villa,F,7.8,17,0.0,0.0,0.0,0.0,0.0
 56,56,Abraham,Aston Villa,F,5.5,17,0.0,0.0,0.0,0.0,0.0
@@ -11208,21 +11208,21 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 138,138,Kostoulas,Brighton,F,5.4,17,3.28,60.15,11.0,70.0,1.0
 139,139,Ferguson,Brighton,F,4.9,17,0.0,0.0,0.0,0.0,0.0
 594,594,David,Brighton,F,5.9,17,0.03,0.24,0.0,0.0,0.0
-136,136,Welbeck,Chelsea,F,5.7,17,1.31,17.37,0.0,0.0,0.0
-165,165,João Pedro,Chelsea,F,7.5,17,4.68,67.05,0.0,0.0,0.0
+136,136,Welbeck,Chelsea,F,5.7,17,1.31,17.37,1.0,24.0,1.0
+165,165,João Pedro,Chelsea,F,7.5,17,4.68,67.05,17.0,65.0,1.0
 168,168,Marc Guiu,Chelsea,F,5.0,17,0.0,0.0,0.0,0.0,0.0
 169,169,Mheuka,Chelsea,F,4.5,17,0.0,0.0,0.0,0.0,0.0
 170,170,Emegha,Chelsea,F,4.9,17,0.0,0.0,0.0,0.0,0.0
 193,193,Wright,Coventry City,F,5.3,17,0.0,0.0,0.0,0.0,0.0
-194,194,Thomas-Asante,Coventry City,F,5.0,17,3.48,68.85,0.0,0.0,0.0
+194,194,Thomas-Asante,Coventry City,F,5.0,17,3.48,68.85,4.0,33.0,1.0
 195,195,Simms,Coventry City,F,4.7,17,0.65,5.49,0.0,0.0,0.0
 196,196,Markelo,Coventry City,F,5.0,17,0.0,0.0,0.0,0.0,0.0
 197,197,Bassette,Coventry City,F,4.5,17,0.0,0.0,0.0,0.0,0.0
 492,492,Awoniyi,Coventry City,F,5.3,17,0.0,0.0,0.0,0.0,0.0
-599,599,Cherif,Coventry City,F,5.0,17,0.85,15.24,0.0,0.0,0.0
+599,599,Cherif,Coventry City,F,5.0,17,0.85,15.24,1.0,56.0,1.0
 222,222,Strand Larsen,Crystal Palace,F,5.9,17,1.28,28.95,0.0,0.0,0.0
 223,223,Mateta,Crystal Palace,F,6.4,17,0.0,0.0,0.0,0.0,0.0
-224,224,Nketiah,Crystal Palace,F,5.3,17,2.75,62.1,0.0,0.0,0.0
+224,224,Nketiah,Crystal Palace,F,5.3,17,2.75,62.1,1.0,59.0,1.0
 225,225,Uche,Crystal Palace,F,5.0,17,0.0,0.0,0.0,0.0,0.0
 248,248,Beto,Everton,F,5.4,17,0.0,0.0,0.0,0.0,0.0
 249,249,Barry,Everton,F,5.7,17,5.11,83.28,2.0,90.0,1.0
@@ -11249,7 +11249,7 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 382,382,Danns,Liverpool,F,4.5,17,0.0,0.0,0.0,0.0,0.0
 411,411,Haaland,Man City,F,15.9,17,5.97,85.07,12.0,90.0,1.0
 439,439,Šeško,Man Utd,F,6.8,17,0.0,0.0,0.0,0.0,0.0
-440,440,Zirkzee,Man Utd,F,5.3,17,1.08,15.33,0.0,0.0,0.0
+440,440,Zirkzee,Man Utd,F,5.3,17,1.08,15.33,1.0,2.0,1.0
 441,441,Obi,Man Utd,F,4.5,17,0.0,0.0,0.0,0.0,0.0
 463,463,Woltemade,Newcastle,F,5.9,17,0.0,0.0,0.0,0.0,0.0
 464,464,Wissa,Newcastle,F,5.7,17,0.0,0.0,0.0,0.0,0.0
@@ -11258,9 +11258,9 @@ index,ID,Name,Team,Pos,price,gw,xp,xmin,rp,rmin,games
 634,634,Fernandez-Pardo,Newcastle,F,5.8,17,3.85,76.2,2.0,90.0,1.0
 664,664,Salia,Newcastle,F,4.5,17,0.0,0.0,0.0,0.0,0.0
 681,681,Bernardinho Cá,Newcastle,F,4.5,17,0.0,0.0,0.0,0.0,0.0
-167,167,Delap,Nott'm Forest,F,5.3,17,3.83,78.45,0.0,0.0,0.0
+167,167,Delap,Nott'm Forest,F,5.3,17,3.83,78.45,1.0,90.0,1.0
 490,490,Wood,Nott'm Forest,F,5.6,17,0.0,0.0,0.0,0.0,0.0
-491,491,Igor Jesus,Nott'm Forest,F,5.6,17,1.81,38.7,0.0,0.0,0.0
+491,491,Igor Jesus,Nott'm Forest,F,5.6,17,1.81,38.7,1.0,25.0,1.0
 493,493,Kalimuendo,Nott'm Forest,F,5.3,17,0.56,3.31,0.0,0.0,0.0
 401,401,Marmoush,Spurs,F,7.0,17,2.09,34.65,0.0,0.0,0.0
 526,526,Solanke,Spurs,F,5.8,17,3.51,62.55,2.0,90.0,1.0
